@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CropStudio</title>
+  <meta name="description" content="Privacy Policy for CropStudio (com.xetriva.cropstudio.app) — on-device photo cropping, resizing, batch editing, and filtering app." />
+  <style>
+    :root {
+      --bg: #0a0e17;
+      --surface: #111827;
+      --surface-alt: #1a2333;
+      --border: #263248;
+      --cyan: #06b6d4;
+      --cyan-soft: rgba(6, 182, 212, 0.14);
+      --coral: #f43f5e;
+      --green: #10b981;
+      --text: #f9fafb;
+      --text-muted: #9ca3af;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(6, 182, 212, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(244, 63, 94, 0.10), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, rgba(17, 24, 39, 0.96), rgba(17, 24, 39, 0.85));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .logo-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: #0d1526;
+      border: 1.5px solid rgba(6, 182, 212, 0.65);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 18px rgba(6, 182, 212, 0.25);
+      flex-shrink: 0;
+    }
+
+    .logo-badge svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .brand-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-pkg {
+      font-size: 0.82rem;
+      color: var(--cyan);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .highlight-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .pill-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+    }
+
+    .pill-card strong {
+      display: block;
+      color: var(--cyan);
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 3px;
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+
+    nav.toc h2 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    nav.toc ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 16px;
+    }
+
+    nav.toc a {
+      color: var(--cyan);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    nav.toc a:hover {
+      text-decoration: underline;
+    }
+
+    main section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+
+    main h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    main h2 .num {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--cyan-soft);
+      color: var(--cyan);
+      font-size: 0.88rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    main h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 16px 0 6px;
+    }
+
+    p {
+      color: #d1d5db;
+      margin-bottom: 12px;
+      font-size: 0.97rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.list {
+      margin: 8px 0 12px 20px;
+      color: #d1d5db;
+      font-size: 0.96rem;
+    }
+
+    ul.list li {
+      margin-bottom: 7px;
+    }
+
+    a {
+      color: var(--cyan);
+    }
+
+    .callout {
+      background: rgba(16, 185, 129, 0.09);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      color: #d1fae5;
+      font-size: 0.93rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td {
+      color: #d1d5db;
+    }
+
+    code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 0.85em;
+      color: var(--cyan);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(244, 63, 94, 0.08));
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      header.hero, main section {
+        padding: 20px 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111827;
+        padding: 0;
+      }
+      header.hero, nav.toc, main section, .pill-card, .contact-box {
+        background: #ffffff;
+        border-color: #d1d5db;
+        box-shadow: none;
+      }
+      p, td, ul.list {
+        color: #1f2937;
+      }
+      .callout {
+        background: #f0fdf4;
+        color: #14532d;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="logo-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 8V5a1 1 0 0 1 1-1h3" stroke="#f43f5e" />
+            <path d="M20 16v3a1 1 0 0 1-1 1h-3" stroke="#f43f5e" />
+            <rect x="6" y="6" width="12" height="12" rx="1.5" stroke="#06b6d4" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">CropStudio — Photo Crop, Resize &amp; Batch Editor</div>
+          <div class="brand-pkg">Package: com.xetriva.cropstudio.app &bull; Developer: Xetriva</div>
+        </div>
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <span><strong>Effective Date:</strong> December 17, 2026</span>
+        <span><strong>Last Updated:</strong> December 17, 2026</span>
+        <span><strong>Contact:</strong> <a href="mailto:info@xetriva.com">info@xetriva.com</a></span>
+      </div>
+
+      <p>
+        Your privacy matters. This Privacy Policy explains how <strong>Xetriva</strong> ("we," "our," or "us") handles information when you use the <strong>CropStudio</strong> Android application ("App"). CropStudio is built with a privacy-first, on-device architecture: your photos stay on your phone.
+      </p>
+
+      <div class="highlight-strip">
+        <div class="pill-card">
+          <strong>100% On-Device Editing</strong>
+          Photos you crop, resize, filter, or batch export are never uploaded to our servers.
+        </div>
+        <div class="pill-card">
+          <strong>No Account Required</strong>
+          Use CropStudio without creating an account, login, or user profile.
+        </div>
+        <div class="pill-card">
+          <strong>Zero Broad Storage Access</strong>
+          Uses Android Photo Picker so you only share the exact photos you choose.
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#photos-media">1. Photos &amp; Media Processing</a></li>
+        <li><a href="#permissions">2. Device Permissions</a></li>
+        <li><a href="#third-party">3. Advertising &amp; In-App Purchases</a></li>
+        <li><a href="#local-storage">4. Local Storage &amp; Data Retention</a></li>
+        <li><a href="#children">5. Children's Privacy</a></li>
+        <li><a href="#your-choices">6. Your Privacy Choices</a></li>
+        <li><a href="#changes">7. Changes to This Policy</a></li>
+        <li><a href="#contact">8. Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="photos-media">
+        <h2><span class="num">1</span> Photos &amp; Media Processing</h2>
+        <div class="callout">
+          <strong>We do not collect, upload, view, or store your photos on external servers.</strong> All image cropping, resizing, batch renaming, ColorMatrix filtering, and JPEG/PNG/WEBP encoding happen locally on your Android device.
+        </div>
+        <p>
+          When you select images using the Android Photo Picker or capture a photo using your device camera inside CropStudio, the image data is processed solely in your device's memory and local storage to display previews and save your exported creations.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2><span class="num">2</span> Device Permissions</h2>
+        <p>CropStudio follows strict least-privilege Android permission practices:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Purpose</th>
+                <th>Required?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>CAMERA</code></td>
+                <td>Allows you to take a new photo directly inside the Editor when you tap the Camera button. Photos taken are processed locally on-device.</td>
+                <td>Optional (requested only when you tap Camera Capture)</td>
+              </tr>
+              <tr>
+                <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>Used exclusively by Google Mobile Ads (AdMob) to load ads on the free tier and by Google Play Billing to verify VIP Pro subscriptions.</td>
+                <td>Install-time network permissions</td>
+              </tr>
+              <tr>
+                <td>Photo Selection (Android Photo Picker)</td>
+                <td>Grants one-time, user-selected access only to the specific images you pick—without requesting broad storage permissions like <code>READ_MEDIA_IMAGES</code> or <code>READ_EXTERNAL_STORAGE</code>.</td>
+                <td>User-initiated per selection</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="third-party">
+        <h2><span class="num">3</span> Advertising &amp; In-App Purchases</h2>
+        <p>
+          While CropStudio does not operate its own backend servers or user accounts, the App integrates trusted Google SDKs that may automatically process certain technical data as described below:
+        </p>
+
+        <h3>Google Mobile Ads (AdMob)</h3>
+        <p>
+          The free version of CropStudio displays banner, interstitial, and optional rewarded ads powered by <strong>Google Mobile Ads (AdMob)</strong>. Google AdMob may automatically collect and process:
+        </p>
+        <ul class="list">
+          <li>Device and other identifiers (such as the Android Advertising ID)</li>
+          <li>Approximate location derived from IP address, app interactions, and ad performance data</li>
+          <li>Crash logs and diagnostic metrics to ensure ad delivery stability and fraud prevention</li>
+        </ul>
+        <p>
+          Learn more about how Google uses data from apps that use its services at
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's Privacy &amp; Terms for Partner Sites</a>
+          and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+
+        <h3>Google Play Billing (VIP Pro Subscription)</h3>
+        <p>
+          CropStudio offers an optional ad-free VIP Pro subscription (<code>cropstudio_vip_pro_monthly</code>) processed entirely through <strong>Google Play Billing</strong>. All payment details, billing addresses, and subscription renewals are handled securely by Google Play. We only receive an anonymous purchase entitlement token/status from Google Play to unlock Pro features and remove ads. We never access or store your credit card or payment account numbers.
+        </p>
+      </section>
+
+      <section id="local-storage">
+        <h2><span class="num">4</span> Local Storage &amp; Data Retention</h2>
+        <p>
+          CropStudio stores your exported project history, custom color filter presets, theme settings, and rewarded export quota locally inside your device's app-private storage (and in your device Gallery/Downloads when you choose to save or share an export).
+        </p>
+        <ul class="list">
+          <li><strong>Retention:</strong> Local files and preferences remain on your device until you delete them in the Saved tab or uninstall the App.</li>
+          <li><strong>Deletion:</strong> You can delete individual exported projects inside CropStudio at any time, clear app storage in Android Settings, or uninstall the App to permanently remove all local app data.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2><span class="num">5</span> Children's Privacy</h2>
+        <p>
+          CropStudio is a general-audience photography utility and is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal data through third-party services or support correspondence, please contact us at <a href="mailto:info@xetriva.com">info@xetriva.com</a> so we can assist promptly.
+        </p>
+      </section>
+
+      <section id="your-choices">
+        <h2><span class="num">6</span> Your Privacy Choices &amp; Controls</h2>
+        <ul class="list">
+          <li><strong>Ad Personalization:</strong> You can reset or delete your Android Advertising ID or opt out of personalized ads anytime in your device's <em>Settings &rarr; Google &rarr; Ads</em> (or <em>Privacy &rarr; Ads</em>).</li>
+          <li><strong>Ad-Free Experience:</strong> Upgrading to the VIP Pro plan via Google Play disables banner, interstitial, and rewarded ad requests inside the App.</li>
+          <li><strong>Camera Permission:</strong> You can grant or revoke Camera access at any time in Android App Settings without affecting Photo Picker editing.</li>
+        </ul>
+      </section>
+
+      <section id="changes">
+        <h2><span class="num">7</span> Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app improvements, legal requirements, or Google Play policy updates. Any changes will be posted on this page with an updated "Last Updated" date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2><span class="num">8</span> Contact Us</h2>
+        <p>
+          If you have any questions, privacy requests, or feedback regarding CropStudio or this Privacy Policy, please contact the developer:
+        </p>
+        <div class="contact-box">
+          <p><strong>Developer:</strong> Xetriva</p>
+          <p><strong>Application:</strong> CropStudio (<code>com.xetriva.cropstudio.app</code>)</p>
+          <p><strong>Email:</strong> <a href="mailto:info@xetriva.com">info@xetriva.com</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Xetriva. All rights reserved. &bull; CropStudio Privacy Policy
+    </footer>
+  </div>
+</body>
+</html>
